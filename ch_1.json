@@ -1,0 +1,26 @@
+{
+  "chapterId": "ch_1",
+  "speaker": "Amit",
+  "sampleRate": 24000,
+  "totalDurationMs": 11367,
+  "sentences": [
+    {
+      "index": 0,
+      "text": "एक घने जंगल में एक पुरानी हवेली थी।",
+      "startMs": 0,
+      "endMs": 3243
+    },
+    {
+      "index": 1,
+      "text": "हर शाम हवाएँ चलतीं और खिड़कियों से मीठी आवाज़ आती थी।",
+      "startMs": 3593,
+      "endMs": 7859
+    },
+    {
+      "index": 2,
+      "text": "आज हम उसी हवेली का रहस्य सुनेंगे।",
+      "startMs": 8209,
+      "endMs": 11367
+    }
+  ]
+}
